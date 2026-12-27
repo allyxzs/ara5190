@@ -1,0 +1,33 @@
+{
+ "n": 5190,
+ "name": "Digital Farming Games Planner",
+ "function": "Local digital farming games planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ffd670",
+ "layout": "pixel",
+ "port": 51900,
+ "defaults": [
+  36.0,
+  9.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  27.0,
+  3.0,
+  18.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned digital farm seasons",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 98 V58 M60 58 q-22 2-26-20 q20-2 26 12 M60 52 q22 2 26-20 q-20-2-26 12\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 98 h72 M32 108 h56\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"28\" r=\"9\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"5\"/></svg>"
+}
